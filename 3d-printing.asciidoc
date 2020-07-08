@@ -7,7 +7,7 @@ toc::[]
 
 # Members printers
 
-- [AnyCubic i3 Mega S](https://www.anycubic.com/products/anycubic-i3-mega) _(alex, benishor)_
+- link:https://www.anycubic.com/products/anycubic-i3-mega[AnyCubic i3 Mega S] _(alex, benishor)_
 
 # Filament sources
 
